@@ -1,0 +1,10 @@
+{
+    "files.associations": {
+        "teacher.h": "c",
+        "student.h": "c",
+        "string.h": "c",
+        "stdio.h": "c"
+    },
+    "C_Cpp.dimInactiveRegions": true,
+    "makefile.configureOnOpen": false
+}
